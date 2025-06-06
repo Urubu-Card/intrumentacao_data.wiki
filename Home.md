@@ -1,1 +1,1 @@
-Welcome to the intrumentacao_data wiki!
+Bem-vindo a enciclopédia de instrumentacao_data! Aqui ficarão as documentações do projeto!
