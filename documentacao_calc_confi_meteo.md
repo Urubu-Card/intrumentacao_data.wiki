@@ -1,0 +1,1 @@
+Decumentação explicativa sobre a calculadora de confiabilidade meteorológica
